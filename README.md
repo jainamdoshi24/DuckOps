@@ -276,5 +276,5 @@ pnpm typecheck        # type-check all packages
 ---
 
 <div align="center">
-Built with TypeScript · Kubernetes · Jenkins · Terraform · Ansible
+TypeScript · Kubernetes · Jenkins · Terraform · Ansible
 </div>
